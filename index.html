@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Buy List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>To Buy List</h1>
+            <p>Clean & simple shopping tracker</p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="new-item" placeholder="Item name..." autocomplete="off">
+            <input type="number" id="new-price" class="input-short" placeholder="$" step="0.01" min="0">
+            <input type="number" id="new-qty" class="input-short" placeholder="Qty" value="1" min="1">
+            <button id="add-btn" class="add-btn" title="Add Item">+</button>
+        </div>
+
+        <div id="empty-state" class="empty-state">
+            <p>Your list is empty. Start adding items!</p>
+        </div>
+
+        <ul id="todo-list" class="todo-list">
+            <!-- Items will be injected here via JS -->
+        </ul>
+
+        <div class="summary">
+            <span id="total-count">0 items to buy</span>
+            <span id="total-price" class="total-cost">Est. Cost: $0.00</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
